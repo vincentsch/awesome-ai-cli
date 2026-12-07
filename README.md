@@ -65,6 +65,12 @@ documented, and scripts can read the output without scraping a screen.
 - [Sentry CLI](https://docs.sentry.io/cli/): Manage releases, commits and
   deployments. Upload source maps and debug files, or look up events from
   scripts.
+- [SatchelSoft receipt check](https://satchelsoft.com/docs/agent-tools/): Check
+  a coding agent's task receipt (claimed commit, required checks, outcomes,
+  evidence) against your own expected-checks file, with JSON, JUnit or
+  Markdown output and exit codes 0/1/2 for CI. `receipt-from-pr.mjs` builds
+  the receipt from saved `gh pr view --json` output with no token. Caveat: it
+  checks the evidence supplied, not delivery.
 
 ## Infrastructure And Cloud
 
