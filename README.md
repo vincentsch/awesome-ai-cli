@@ -315,6 +315,13 @@ documented, and scripts can read the output without scraping a screen.
 
 ## API Contracts, Testing, And Replay
 
+- [Agentrail CLI (`agentrail`)](https://github.com/agentrail-co/agentrail#check-your-site-in-detail):
+  Check whether agents can discover and use a site, its docs, APIs, and MCP
+  servers. `agentrail check <url>` returns a score and per-check results as a
+  table, Markdown, or JSON, and can write that JSON to a file. `--fail-below`
+  sets the CI exit. Local runs skip browser rendering and Cloud-only model
+  judgments.
+
 - [oasdiff](https://github.com/oasdiff/oasdiff/blob/main/docs/DIFF.md):
   Semantic OpenAPI diffs, breaking-change checks, changelogs, JSON or YAML
   reports, and CI exits.
