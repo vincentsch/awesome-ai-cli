@@ -62,6 +62,12 @@ documented, and scripts can read the output without scraping a screen.
   terminals or call TeamCity's REST API.
 - [GitHub Actions `act`](https://github.com/nektos/act): Run GitHub Actions
   jobs locally before pushing. Local runs differ from GitHub-hosted runners.
+- [Software Factory (`factory`)](https://github.com/agentrail-co/software-factory):
+  Validate `.factory/` workflows, preview a plan diff, and run offline
+  verification gates against a base and head (`factory validate`,
+  `factory plan`, `factory gate run`) before a merge. Results are
+  deterministic and local. `factory up` is the interactive orchestrator and
+  is separate from those gate commands.
 - [Sentry CLI](https://docs.sentry.io/cli/): Manage releases, commits and
   deployments. Upload source maps and debug files, or look up events from
   scripts.
