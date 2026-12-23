@@ -282,6 +282,10 @@ documented, and scripts can read the output without scraping a screen.
   with reviewable diffs.
 - [Gitleaks](https://github.com/gitleaks/gitleaks): Git history, worktrees,
   files, and stdin secret scans with JSON, CSV, JUnit, and SARIF reports.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle): Staged-diff secret,
+  risky-pattern, and quality-gate checks as a local CLI, pre-commit hook, or
+  GitHub Action. Exits non-zero on findings; it is a hygiene gate, not a full
+  SAST/DAST scanner.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog): Git, GitHub,
   GitLab, S3, Docker, filesystem, and CI secret scans with verification and
   JSON output.
