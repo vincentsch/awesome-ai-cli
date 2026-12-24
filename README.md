@@ -371,6 +371,9 @@ documented, and scripts can read the output without scraping a screen.
 - [Mux CLI](https://www.mux.com/docs/integrations/mux-cli): Video assets, live
   streams, playback IDs, signed URLs, and local webhook listen, replay, and
   trigger flows.
+- [OrkasVideoStudio (`ovs`)](https://github.com/Orkas-AI/Orkas-VideoStudio):
+  Inspect scene timelines and check an edit as JSON before rendering. Local
+  rendering needs Node.js 22+ and FFmpeg.
 - [Shopify CLI](https://shopify.dev/docs/api/shopify-cli): Apps, themes,
   extensions, functions, deploys, and local previews for Shopify projects.
 - [Ghost CLI](https://docs.ghost.org/ghost-cli): Ghost install, upgrade,
